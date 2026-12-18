@@ -32,4 +32,5 @@ transformers
 timm
 
 รูปภาพผลการทำงาน
+
 <img width="612" height="408" alt="result" src="https://github.com/user-attachments/assets/7123dafd-6e49-4ca4-9cad-c5441a74ae28" />
